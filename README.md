@@ -11,9 +11,9 @@
 [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](https://github.com/hacky1997/voice-based-email-for-blind/fork)
 [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
  
-`Created By : Sayak Naskar`
+`Created By :Anshita Sharma`
 `License : MIT`
-`Email: sayaknaskar@gmail.com`
+`Email: anshitaasharma10@gmail.com`
 
 </p>
 
